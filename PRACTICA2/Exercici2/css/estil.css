@@ -1,0 +1,72 @@
+body {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/*Fem que ocupi el 100% de l'amplada i fem que els ítems es desplacin a les vores,
+fons fosc i color del text blanc*/
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2c3e50;
+    color: white;
+}
+
+/*Navegació en horitzontal, treiem els punts*/
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+/*Text en blanc, treiem el subratllat dels URL*/
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/*Efecte hover als enllaços de la navegació*/
+nav a:hover {
+    text-decoration: underline;
+}
+
+/*Main ocupa el 70% de la pàgina*/
+main {
+    width: 70%;
+}
+
+/*Fons dels <article> en blanc, 4px a la vora esquerra, text de color #27ae60 i box shadow*/
+article {
+    background-color: white;
+    border-left: 4px solid #27ae60;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/*Títols en verd fosc*/
+article h2 {
+    color: darkgreen;
+}
+
+/*Aside ocupa el 28% de la pàgina, fons #ecf0f1, títol verd fosc i punts d ela llista #27ae60*/
+aside {
+    width: 28;
+    background-color: #ecf0f1;
+}
+
+aside h2 {
+    color: darkgreen;
+}
+
+aside li::marker {
+    color: #27ae60;
+}
+
+/*Footer centrat, fons #2c3e50 i text gris clar*/
+footer {
+    width: 100%;
+    text-align: center;
+    background-color: #2c3e50;
+    color: lightgrey;
+}
